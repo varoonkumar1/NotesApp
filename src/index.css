@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+.inputButton:has(input:checked) .round-checkbox span{
+  background-color: #ff5a5f;
+  border-color: #ff5a5f;
+}
+.round-checkbox:has(input:checked) .task p{
+  text-decoration: line-through;
+}
+
+.round-checkbox span::after {
+  content: "";
+  position: absolute;
+  display: none; 
+}
+
+/* show checkmark when checked */
+.inputButton:has(input:checked) span::after {
+  display: block;
+  left: 8px;
+  top: 3px;
+  width: 5px;
+  height: 12px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
